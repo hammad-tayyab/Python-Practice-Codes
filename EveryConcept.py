@@ -429,5 +429,7 @@ import sys
 print(sys.version)
 import numpy as np
 import pandas as pd
+import utils.transport
+import utils.session
 print(np.__version__)
 print(pd.__version__)
